@@ -1,0 +1,23 @@
+{
+  "name": "spec-coding",
+  "description": "Spec Coding pipeline: 8 skills converting infrastructure needs into executable task lists through structured documentation templates",
+  "version": "1.0.0",
+  "author": {
+    "name": "Ren Zhichao"
+  },
+  "homepage": "https://github.com/lew/spec-coding",
+  "repository": "https://github.com/lew/spec-coding",
+  "license": "MIT",
+  "keywords": [
+    "specification",
+    "infrastructure",
+    "platform-engineering",
+    "templates",
+    "gap-analysis",
+    "requirements",
+    "architecture",
+    "task-management",
+    "iac",
+    "devops"
+  ]
+}

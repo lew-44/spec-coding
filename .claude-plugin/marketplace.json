@@ -1,0 +1,31 @@
+{
+  "name": "spec-coding",
+  "description": "Infrastructure spec coding pipeline: 8 skills guiding teams from GAP analysis through requirements, architecture design, and executable task lists. Structured documentation before implementation.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Ren Zhichao"
+  },
+  "repository": "https://github.com/lew/spec-coding",
+  "homepage": "https://github.com/lew/spec-coding",
+  "license": "MIT",
+  "categories": [
+    "workflows",
+    "documentation",
+    "infrastructure",
+    "platform-engineering",
+    "project-management"
+  ],
+  "tags": [
+    "specification",
+    "gap-analysis",
+    "requirements",
+    "architecture",
+    "task-management",
+    "iac",
+    "devops",
+    "templates"
+  ],
+  "requires": {
+    "claude-code": ">=1.0.0"
+  }
+}
